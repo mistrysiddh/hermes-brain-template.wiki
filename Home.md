@@ -38,3 +38,6 @@ vault.
 ## Getting started
 
 See the [Installation Guide](Installation-Guide) for step‑by‑step instructions, or paste the **master install prompt** from [INSTALL_PROMPT.md](https://github.com/mistrysiddh/hermes-brain-template/blob/main/INSTALL_PROMPT.md) directly into your Hermes chat to set up the vault and hourly archiving in one go.
+
+---
+*Built with ❤️ by Siddh and Nisha*
