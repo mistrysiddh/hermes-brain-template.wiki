@@ -26,6 +26,14 @@ All agent skills live in `_System/Scripts/` of the [Hermes Brain template](https
 | **paper-mapping** | `paper_mapping/cli.py` | Paper mapping — related papers, citations, cited-by, same-author works via OpenAlex API + Inciteful.XYZ features (similarity, importance, literature connector, citation network, graph pruning, keyword/author/year filters, extended graph; **v1.54.0**) |
 | **smart-memory** | `smart_memory.py` | Smart memory & RAG — System-One control, multi-relational storage, RAG retrieval, model routing |
 | **knowledge-management** | `knowledge_management.py` | Knowledge management — decision systems, rules, KB articles, ontology objects/links, datasets, knowledge map |
+| **borg** | `borg/cli.py` | Skill-pack digestion — artifact intake/TRUST/ART adapters, record schema ⟨M,R,C,P,T,N,X,E,D⟩, 7 kinds (Role, Skill, Orchestration, Trigger, Policy, Resource, Tool-binding), TRUST scanner, repo layout (§19.1). Phase 1 of skill-pack-digest v25.0. |
+| **pm-best-practices** | `pm_best_practices.py` | Kent Beck — Tidy First, TDD loops, simple design, behavior slicing, ADR lifecycle |
+| **pm-best-practices-fowler** | `pm_best_practices_fowler.py` | Martin Fowler — refactoring catalog, smell→refactor map, metrics, DI pack, ADR lifecycle |
+| **pm-best-practices-martin** | `pm_best_practices_martin.py` | Robert C. Martin — Clean Code rules, SOLID, Clean Architecture layers, ADR lifecycle |
+| **pm-best-practices-feathers** | `pm_best_practices_feathers.py` | Michael Feathers — characterization tests, seams & dependency breaking, legacy change algorithms |
+| **pm-best-practices-freeman-pryce** | `pm_best_practices_freeman_pryce.py` | Freeman & Pryce — GOOS object design, outside-in TDD, iterative design |
+| **pm-best-practices-farley** | `pm_best_practices_farley.py` | Dave Farley — delivery pipelines, automated acceptance gates, trunk-based development |
+| **pm-best-practices-meyer** | `pm_best_practices_meyer.py` | Bertrand Meyer — Design by Contract, Command-Query Separation, Open/Closed Principle |
 
 ## Sub-Skill Hierarchies
 

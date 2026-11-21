@@ -56,6 +56,14 @@ The repo ships with **32+ multi-harness agent skills** in `_System/Scripts/`. Ea
 | **paper-mapping** | Paper mapping — citations, cited-by, same-author works via OpenAlex + Inciteful.XYZ features (similarity, importance, literature connector, citation network, graph pruning, filters; v1.54.0) |
 | **smart-memory** | Smart memory & RAG — System-One control, multi-relational storage, RAG retrieval |
 | **knowledge-management** | Knowledge management — decision systems, rules, ontology, datasets, knowledge map |
+| **borg** | Skill-pack digestion — artifact intake/TRUST/ART adapters, record schema ⟨M,R,C,P,T,N,X,E,D⟩, 7 kinds (Role, Skill, Orchestration, Trigger, Policy, Resource, Tool-binding), TRUST scanner, repo layout (§19.1). Phase 1 of skill-pack-digest v25.0. |
+| **pm-best-practices** | Kent Beck — Tidy First, TDD loops, simple design, behavior slicing, ADR lifecycle |
+| **pm-best-practices-fowler** | Martin Fowler — refactoring catalog, smell→refactor map, metrics, DI pack, ADR lifecycle |
+| **pm-best-practices-martin** | Robert C. Martin — Clean Code rules, SOLID, Clean Architecture layers, ADR lifecycle |
+| **pm-best-practices-feathers** | Michael Feathers — characterization tests, seams & dependency breaking, legacy change algorithms |
+| **pm-best-practices-freeman-pryce** | Freeman & Pryce — GOOS object design, outside-in TDD, iterative design |
+| **pm-best-practices-farley** | Dave Farley — delivery pipelines, automated acceptance gates, trunk-based development |
+| **pm-best-practices-meyer** | Bertrand Meyer — Design by Contract, Command-Query Separation, Open/Closed Principle |
 
 Each skill is also available as a GitHub Agent in `.github/agents/` — reference them as `@hermes-brain <skill-name>`.
 
@@ -64,4 +72,5 @@ Each skill is also available as a GitHub Agent in `.github/agents/` — referenc
 See the [Installation Guide](Installation-Guide) for step‑by‑step instructions, or paste the **master install prompt** from [INSTALL_PROMPT.md](https://github.com/mistrysiddh/hermes-brain-template/blob/main/INSTALL_PROMPT.md) directly into your Hermes chat to set up the vault and hourly archiving in one go.
 
 ---
+
 *Built with ❤️ by Siddh and Nisha*
